@@ -1,0 +1,4 @@
+/craft 9
+/runmacro retainer-loop
+/wait 3760-3850
+/loop
