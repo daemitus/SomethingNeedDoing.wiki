@@ -1,4 +1,4 @@
-I've seen some questions regarding how to write loops with LUA, so I'll happily share mine! _This is my actual loop that I use._
+I've seen some questions regarding how to write loops with LUA, so I'll happily share mine! _This is my actual loop that I use. If food or potion is not needed, those sections can be commented out._
 
 ```
 while true do
