@@ -1,5 +1,7 @@
+Set the target to your locale specific retainer
 
-/target "Krämerklingel" <wait.1.5>
+<pre><code>
+/target "Retainer Bell" <wait.1.5>
 /send Numpad0
 /wait 1
 
@@ -123,3 +125,4 @@
 /wait 2
 
 /send "ESCAPE"
+</code></pre>
