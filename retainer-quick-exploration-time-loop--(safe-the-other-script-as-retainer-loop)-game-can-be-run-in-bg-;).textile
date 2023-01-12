@@ -1,6 +1,8 @@
 In the script before change the wait 1 to wait 5 the u can run it in Background 
+<pre><code>
 
 /craft 9
 /runmacro retainer-loop
 /wait 3760-3850
 /loop
+</code></pre>
