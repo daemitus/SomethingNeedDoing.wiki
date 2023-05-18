@@ -4,9 +4,9 @@ yield("/echo Gil gefunden")
 yield("/wait 2")
 while ( GetNodeText('Bank',25) ~= "0" )
 do
-yield("/wait 1.5")
+yield("/wait 0.1")
 yield("/send NUMPAD2")
-yield("/wait 1.5")
+yield("/wait 0.1")
 yield("/send NUMPAD9")
 end
 yield("/wait 1.5")
