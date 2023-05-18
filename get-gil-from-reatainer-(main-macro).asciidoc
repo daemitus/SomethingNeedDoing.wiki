@@ -1,7 +1,6 @@
+```
 /wait 1.2
-
 /click "select_string2"
-
 /waitaddon "Bank"
-
 /runmacro gilcheck
+```
